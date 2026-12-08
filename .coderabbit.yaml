@@ -9,6 +9,10 @@ reviews:
   sequence_diagrams: false
   suggested_reviewers: false
   auto_review:
+    # One review when a pull request opens. Later pushes wait for an
+    # `@coderabbitai review` comment, so the hourly review limit goes to the
+    # head that merges.
+    auto_incremental_review: false
     ignore_usernames:
       - dependabot[bot]
   path_filters:
